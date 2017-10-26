@@ -1,0 +1,1 @@
+En esta semana hemos estado realizando el diagrama de clases UML, donde detallamos las diferentes clases que contendrá nuestra aplicación así como las dependencias entre ellas, atributos y métodos que la forman.
