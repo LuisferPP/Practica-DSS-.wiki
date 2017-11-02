@@ -1,0 +1,1 @@
+En esta semana hemos intentado aplicar los patrones de diseño vistos en clase de teoría, para así mejorar nuestro diseño UML. Hemos aplicado patrones como Builder y Fábrica Abstracta. Además hemos comenzado a describir los casos de uso. 
