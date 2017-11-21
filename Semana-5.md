@@ -1,0 +1,1 @@
+En esta semana nos hemos centrado en acabar parte del código que dejamos pendiente de la semana pasada y corrección de errores, además del planteamiento de qué patrones poder aplicar para mejorar dicho código. Implementación del método main.
