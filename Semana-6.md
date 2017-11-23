@@ -1,0 +1,1 @@
+Hemos continuado con la implementacion de las clases, y modificaciones oportunas para la mejora del codigo ya que nos vamos dando cuenta de fallos que arreglar. Aplicado el patron Singleton en la clase FabricaTablero
