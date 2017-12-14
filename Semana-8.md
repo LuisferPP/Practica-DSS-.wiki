@@ -1,0 +1,1 @@
+En esta semana nos hemos encargado de ejecutar el código y depurar errores de memoria principalmente, además de darnos cuenta de errores lógicos. Hemos corregido y mejorado la aplicación al realizar las pruebas de su ejecución.
