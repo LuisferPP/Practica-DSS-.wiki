@@ -1,0 +1,1 @@
+Hemos dedicado el tiempo de la clase de prácticas a corregir y depurar el código de nuestro proyecto para evitar excepciones en la ejecución del mismo.
