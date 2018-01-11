@@ -1,0 +1,1 @@
+En esta semana hemos corregido fallos de memoria y conseguido la ejecución de la aplicación sin fallos. Procederemos a añadir funcionalidades como guardar una partida.
