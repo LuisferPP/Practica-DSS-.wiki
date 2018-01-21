@@ -1,0 +1,1 @@
+Esta semana la hemos dedicado a corregir detalles y mejorar la aplicación. Hemos conseguido añadir la funcionalidad de guardar partida en cualquier momento y mostrar un tablero de juego con la posición de los jugadores en cada momento.
